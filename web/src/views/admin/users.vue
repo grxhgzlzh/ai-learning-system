@@ -37,9 +37,9 @@
             v-if="row.status === 1"
             size="small"
             type="danger"
-            @click="toggleStatus(row, 0)"
+            @click="toggleStatus(row as AdminUser, 0)"
           >禁用</el-button>
-          <el-button v-else size="small" type="success" @click="toggleStatus(row, 1)">解禁</el-button>
+          <el-button v-else size="small" type="success" @click="toggleStatus(row as AdminUser, 1)">解禁</el-button>
         </template>
       </el-table-column>
     </el-table>

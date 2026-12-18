@@ -4,7 +4,6 @@
       :model-value="Math.round(rating)"
       disabled
       :max="5"
-      :size="size"
       show-score
       :score-template="scoreText"
     />
@@ -18,11 +17,9 @@ import { computed } from 'vue';
 const props = withDefaults(
   defineProps<{
     rating: number;
-    size?: number;
     showValue?: boolean;
   }>(),
   {
-    size: 14,
     showValue: false,
   }
 );

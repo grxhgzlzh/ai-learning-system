@@ -70,9 +70,9 @@ const total = ref(0);
 const loading = ref(false);
 const submitting = ref(false);
 
-const form = reactive<{ content: string; rating: number | null }>({
+const form = reactive<{ content: string; rating: number | undefined }>({
   content: '',
-  rating: null,
+  rating: undefined,
 });
 
 async function loadComments() {
@@ -99,7 +99,7 @@ async function onSubmit() {
     });
     ElMessage.success('评论成功');
     form.content = '';
-    form.rating = null;
+    form.rating = undefined;
     await loadComments();
   } finally {
     submitting.value = false;
