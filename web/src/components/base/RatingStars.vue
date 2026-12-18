@@ -39,5 +39,4 @@ const scoreText = computed(() => `${props.rating.toFixed(1)} 分`);
     font-weight: 600;
   }
 }
-}
 </style>
