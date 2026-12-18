@@ -66,5 +66,4 @@ async function onDelete(row: AdminComment) {
 }
 
 onMounted(loadList);
-</style>
 </script>
