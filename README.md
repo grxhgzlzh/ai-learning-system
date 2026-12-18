@@ -10,7 +10,7 @@
 - **Pinia** 2.1（pinia-plugin-persistedstate 持久化）
 - **Vue Router 4**（路由懒加载 + 登录 / 权限守卫）
 - **Axios** 封装统一请求 / 响应拦截
-- **ECharts**、**dayjs**、**NProgress**、**SASS**
+- **ECharts**、**dayjs**、**NProgress**、SASS
 
 ### 后端（server/）
 - **Node.js 18+** + **Express 4**
@@ -41,8 +41,8 @@ ai-learning-system/
 │   │   ├── services/              # 业务逻辑层
 │   │   ├── routes/                 # 路由层
 │   │   ├── middleware/             # 鉴权、校验、限流、分页、错误处理
-│   │   ├── validators/             # Joi 校验 Schema
-│   │   ├── cache/                  # Redis 单例与 Key 管理
+│   │   ├── validators/            # Joi 校验 Schema
+│   │   ├── cache/                 # Redis 单例与 Key 管理
 │   │   ├── utils/                  # 错误、响应、日志、密码、Token、文件工具
 │   │   ├── app.js                  # Express 应用装配
 │   │   └── server.js               # 启动入口
