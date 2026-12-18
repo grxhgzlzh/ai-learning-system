@@ -28,7 +28,7 @@
       <el-table-column prop="avg_rating" label="评分" width="80" />
       <el-table-column label="精选" width="90">
         <template #default="{ row }">
-          <el-switch :model-value="row.is_featured === 1" @change="(val: boolean) => toggleFeatured(row, val)" />
+          <el-switch :model-value="row.is_featured === 1" @change="(val) => toggleFeatured(row as Material, Boolean(val))" />
         </template>
       </el-table-column>
       <el-table-column label="状态" width="90">
@@ -40,7 +40,7 @@
       </el-table-column>
       <el-table-column label="操作" width="120" fixed="right">
         <template #default="{ row }">
-          <el-button size="small" type="danger" @click="onDelete(row)">删除</el-button>
+          <el-button size="small" type="danger" @click="onDelete(row as Material)">删除</el-button>
         </template>
       </el-table-column>
     </el-table>

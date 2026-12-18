@@ -6,7 +6,7 @@
       </el-button>
     </div>
 
-    <el-table :data="tree" row-key="category_id" default-expand-all tree-props="children">
+    <el-table :data="tree" row-key="category_id" default-expand-all :tree-props="{ children: 'children' }">
       <el-table-column prop="category_name" label="分类名称" min-width="200" />
       <el-table-column prop="description" label="描述" min-width="260" show-overflow-tooltip />
       <el-table-column prop="sort_order" label="排序" width="90" />
@@ -19,9 +19,9 @@
       </el-table-column>
       <el-table-column label="操作" width="200" fixed="right">
         <template #default="{ row }">
-          <el-button size="small" type="primary" @click="openCreate(row)">添加子分类</el-button>
-          <el-button size="small" @click="openEdit(row)">编辑</el-button>
-          <el-button size="small" type="danger" @click="onDelete(row)">删除</el-button>
+          <el-button size="small" type="primary" @click="openCreate(row as Category)">添加子分类</el-button>
+          <el-button size="small" @click="openEdit(row as Category)">编辑</el-button>
+          <el-button size="small" type="danger" @click="onDelete(row as Category)">删除</el-button>
         </template>
       </el-table-column>
     </el-table>
