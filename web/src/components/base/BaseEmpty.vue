@@ -1,0 +1,20 @@
+<template>
+  <div class="base-empty">
+    <el-empty :description="description" :image-size="imageSize">
+      <slot />
+    </el-empty>
+  </div>
+</template>
+
+<script setup lang="ts">
+withDefaults(
+  defineProps<{
+    description?: string;
+    imageSize?: number;
+  }>(),
+  {
+    description: '暂无数据',
+    imageSize: 120,
+  }
+);
+</script>
